@@ -5,21 +5,21 @@
 class RidlLsp < Formula
   desc "Language server for RIDL schema files"
   homepage "https://github.com/webrpc/ridl-lsp"
-  version "1.5.0"
+  version "1.5.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/webrpc/ridl-lsp/releases/download/v1.5.0/ridl-lsp.darwin-amd64"
-      sha256 "c473c88649cfdb41dd028f898b47789941e9d902d474e1d1433e4cd5b6be91bd"
+      url "https://github.com/webrpc/ridl-lsp/releases/download/v1.5.1/ridl-lsp.darwin-amd64"
+      sha256 "3f5b101e442a6de633459ff88fe917cceeef617ab3c39fb01f77f4454ce61f6c"
 
       define_method(:install) do
         bin.install "ridl-lsp.darwin-amd64" => "ridl-lsp"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/webrpc/ridl-lsp/releases/download/v1.5.0/ridl-lsp.darwin-arm64"
-      sha256 "cba8a5cbc6018ff8710bf58efeedf011539b59737a82df7ce568d26ff06237d7"
+      url "https://github.com/webrpc/ridl-lsp/releases/download/v1.5.1/ridl-lsp.darwin-arm64"
+      sha256 "5945ec25d14aad29c9978ec80facf9b3ece00ab0754969b1819cd87c7f5885e4"
 
       define_method(:install) do
         bin.install "ridl-lsp.darwin-arm64" => "ridl-lsp"
@@ -29,15 +29,15 @@ class RidlLsp < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/webrpc/ridl-lsp/releases/download/v1.5.0/ridl-lsp.linux-amd64"
-      sha256 "91ae4db2423ba7ce0d99ba112339f34b9d0d90649f99b98108bba2cfbea3debd"
+      url "https://github.com/webrpc/ridl-lsp/releases/download/v1.5.1/ridl-lsp.linux-amd64"
+      sha256 "00fc7e9592c7bccc7bf0d17cf6630d0d330906e1098897585ccebe188cbb87be"
       define_method(:install) do
         bin.install "ridl-lsp.linux-amd64" => "ridl-lsp"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/webrpc/ridl-lsp/releases/download/v1.5.0/ridl-lsp.linux-arm64"
-      sha256 "3ee021cf59c42c759343608b0fbd5979eaca3511ee522237d245df3d190ec05e"
+      url "https://github.com/webrpc/ridl-lsp/releases/download/v1.5.1/ridl-lsp.linux-arm64"
+      sha256 "7d434ee7e6d9267ae4c71119aeaf6195f34a4e21e34bedd1e560c59d5d1e660e"
       define_method(:install) do
         bin.install "ridl-lsp.linux-arm64" => "ridl-lsp"
       end
