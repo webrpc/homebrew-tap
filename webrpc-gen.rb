@@ -5,21 +5,21 @@
 class WebrpcGen < Formula
   desc "generate source code for your target language from webrpc schema"
   homepage "https://github.com/webrpc/webrpc"
-  version "0.52.0"
+  version "0.53.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/webrpc/webrpc/releases/download/v0.52.0/webrpc-gen.darwin-amd64"
-      sha256 "4bb12b46fea36a64cb06ad29502b1ae2307d4ab6a1a38672e7c0becc2eeb12d7"
+      url "https://github.com/webrpc/webrpc/releases/download/v0.53.0/webrpc-gen.darwin-amd64"
+      sha256 "da657bc9af98c6466802c78ae04077422ac5279dc928cb374e042bffe05a3a7a"
 
       define_method(:install) do
         bin.install "webrpc-gen.darwin-amd64" => "webrpc-gen"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/webrpc/webrpc/releases/download/v0.52.0/webrpc-gen.darwin-arm64"
-      sha256 "017bb525da9e8373fff72e18070a47497780bd447674a2877385dc81c5381654"
+      url "https://github.com/webrpc/webrpc/releases/download/v0.53.0/webrpc-gen.darwin-arm64"
+      sha256 "677812e0fbff51c5f19cb10ffe2926641ec82793ee9e32680d9da48aa32efb93"
 
       define_method(:install) do
         bin.install "webrpc-gen.darwin-arm64" => "webrpc-gen"
@@ -29,15 +29,15 @@ class WebrpcGen < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/webrpc/webrpc/releases/download/v0.52.0/webrpc-gen.linux-amd64"
-      sha256 "958dbe4d0949b248d18f344c88784d2b9203a018541d5b39160fe64375d0084e"
+      url "https://github.com/webrpc/webrpc/releases/download/v0.53.0/webrpc-gen.linux-amd64"
+      sha256 "0e6eafa00ac85eeb0e8780a59d2cd31977c15d907aedcd1055273a58c44cb92b"
       define_method(:install) do
         bin.install "webrpc-gen.linux-amd64" => "webrpc-gen"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/webrpc/webrpc/releases/download/v0.52.0/webrpc-gen.linux-arm64"
-      sha256 "ec1f9ffc05fc8516b8d7663a31156b468efb4aa6bd754afb2009c555fc807e06"
+      url "https://github.com/webrpc/webrpc/releases/download/v0.53.0/webrpc-gen.linux-arm64"
+      sha256 "b75507da1e5967e3db515126f6544dd91dc80fd44e6c27efda93b0668759d78c"
       define_method(:install) do
         bin.install "webrpc-gen.linux-arm64" => "webrpc-gen"
       end
