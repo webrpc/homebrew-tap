@@ -5,21 +5,21 @@
 class Ridlfmt < Formula
   desc "formatter for webrpc RIDL schema files"
   homepage "https://github.com/webrpc/ridlfmt"
-  version "0.4.1"
+  version "0.4.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/webrpc/ridlfmt/releases/download/v0.4.1/ridlfmt.darwin-amd64"
-      sha256 "5844d4615317a7ed09b38e5e29dfe59228ccad1998f1b6f3ed60997ee73437c0"
+      url "https://github.com/webrpc/ridlfmt/releases/download/v0.4.2/ridlfmt.darwin-amd64"
+      sha256 "64d12bea3934d71bedbd72e20ecda822a006e584679d2b8229d1ea510d4a97ba"
 
       define_method(:install) do
         bin.install "ridlfmt.darwin-amd64" => "ridlfmt"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/webrpc/ridlfmt/releases/download/v0.4.1/ridlfmt.darwin-arm64"
-      sha256 "74db2e5d883eb350c84889d7136425bd41bb8d82961a7f3b6a2c85f80a8ed9e3"
+      url "https://github.com/webrpc/ridlfmt/releases/download/v0.4.2/ridlfmt.darwin-arm64"
+      sha256 "f3d679d501594e01bd338e1427219dec76ba0454604858a6f318c733983b2ffd"
 
       define_method(:install) do
         bin.install "ridlfmt.darwin-arm64" => "ridlfmt"
@@ -29,15 +29,15 @@ class Ridlfmt < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/webrpc/ridlfmt/releases/download/v0.4.1/ridlfmt.linux-amd64"
-      sha256 "2776e24e02dd930accb70855c165a48c9c6b8df6e9ff1307aadb6ffd881d23d3"
+      url "https://github.com/webrpc/ridlfmt/releases/download/v0.4.2/ridlfmt.linux-amd64"
+      sha256 "4263a783c4b3890edd6f774b1f1a2e9d4475deb55214cf374408a2ae5ddc44fc"
       define_method(:install) do
         bin.install "ridlfmt.linux-amd64" => "ridlfmt"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/webrpc/ridlfmt/releases/download/v0.4.1/ridlfmt.linux-arm64"
-      sha256 "cee3f9a8da83cc9ba3cc40687cffb1dfa90cf69543d81dda052b0ca43377511c"
+      url "https://github.com/webrpc/ridlfmt/releases/download/v0.4.2/ridlfmt.linux-arm64"
+      sha256 "d3f943bdb6a700b33abb3c88c235f57d0793840e74ece5659ed33a67c57c2d6d"
       define_method(:install) do
         bin.install "ridlfmt.linux-arm64" => "ridlfmt"
       end
